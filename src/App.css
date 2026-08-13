@@ -1,0 +1,231 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f3f6f8;
+  color: #263238;
+}
+
+/* Header */
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #d9e0e5;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: #29465b;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+header p {
+  color: #71808c;
+  font-size: 14px;
+}
+
+/* Main */
+
+main {
+  width: 90%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px 0;
+  flex: 1;
+}
+
+/* Search */
+
+.search-box {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto 28px;
+
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  flex: 1;
+
+  padding: 12px 14px;
+
+  background: #ffffff;
+
+  border: 1px solid #cbd5dc;
+  border-radius: 5px;
+
+  outline: none;
+
+  color: #263238;
+  font-size: 15px;
+}
+
+.search-box input:focus {
+  border-color: #5d7d92;
+}
+
+.search-box input::placeholder {
+  color: #9aa6ad;
+}
+
+.search-box button {
+  padding: 0 22px;
+
+  background: #526f82;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #435e70;
+}
+
+/* Movie Card */
+
+.movie-card {
+  width: 100%;
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  background: #ffffff;
+
+  border: 1px solid #dce2e6;
+  border-radius: 8px;
+
+  padding: 24px;
+
+  display: flex;
+  gap: 26px;
+}
+
+/* Poster */
+
+.movie-poster {
+  width: 210px;
+  height: 300px;
+
+  object-fit: cover;
+
+  border-radius: 5px;
+
+  background: #e8ecef;
+}
+
+/* Movie Details */
+
+.movie-info {
+  flex: 1;
+  padding-top: 3px;
+}
+
+.movie-info h2 {
+  color: #29465b;
+
+  font-size: 27px;
+  font-weight: 600;
+
+  margin-bottom: 18px;
+}
+
+.movie-info p {
+  color: #596873;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  margin-bottom: 11px;
+}
+
+.movie-info strong {
+  color: #334e5f;
+}
+
+.plot {
+  margin-top: 4px;
+}
+
+/* Error / Loading */
+
+.error {
+  max-width: 500px;
+
+  margin: 20px auto;
+
+  padding: 12px;
+
+  text-align: center;
+
+  color: #9b4545;
+
+  background: #fff5f5;
+
+  border: 1px solid #ead0d0;
+
+  border-radius: 5px;
+
+  font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+  background: #29465b;
+
+  color: #dbe4e9;
+
+  text-align: center;
+
+  padding: 14px;
+
+  font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+  main {
+    padding: 20px 0;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    height: 42px;
+  }
+
+  .movie-card {
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 20px;
+  }
+
+  .movie-info {
+    text-align: center;
+  }
+
+  .movie-poster {
+    width: 190px;
+    height: 275px;
+  }
+
+  .movie-info h2 {
+    font-size: 23px;
+  }
+}
